@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>Dismia (Transtorno depresivo persistente)</title>
+</head>
+<style>
+      body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #eef3f8;
+    }.banner {
+  position: relative;
+  width: 100%;
+  height: 250px;
+  background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+              url('data:image/webp;base64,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');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}   
+        a:hover{
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% {box-shadow: 0 0 50px rgb(119, 255, 0);}
+            50%{box-shadow: 0 0 50px rgb(0, 255, 0);}
+            100%{box-shadow: 0 0 50px rgb(229, 255, 0);}
+        }
+
+
+
+
+    </style>
+<body style="background-image: url(f.JPG);background-repeat: no-repeat;background-position: center center;background-size: cover;margin: 0;min-height: 100vh;">
+     <div class="banner" style="background-color: rgba(83, 79, 79, 0.7); color: white; text-align: center; padding: 20px;">
+        <h1>Bienvenido al Estudio de la Dismia (Transtorno depresivo persistente) </h1>
+    </div>
+        <a style="text-decoration: none;color: black; background: rgba(1, 255, 35, 0.242);text-align: center;position: absolute;top: 150px;left: 300px;padding: 17px 20px;font-size: 10px;cursor: pointer;border-radius: 7px;" href="por4.html">Regresar</a>
+    <a style="text-decoration: none;color: black; background: rgba(1, 255, 35, 0.336);text-align: center;position: absolute;top: 150px;left: 1000px;padding: 17px 20px;font-size: 10px;cursor: pointer;border-radius: 7px;" href="car4.html">Mas informacion</a>
+    <h4 class="text-primary">¿Qué es?</h4>
+    <img src="16.webp" alt="imagen" style="float: right;width: 250px;height: 200px;margin-right: 200px">
+    <p style="color: #ffffff;">Es una forma crónica de depresión leve o moderada que dura mínimo 2 años.<br>No es tan intensa como la depresión mayor, pero es más constante.</p> 
+    <h4 class="text-primary" >¿Quién lo descubrió?</h4>
+    <p class="text-white">El término fue introducido por Robert Spitzer en 1970.<br>En 1980 el DSM-III lo incluyó como “Distimia”.<br>En 2013 el DSM-5 lo renombró como Trastorno Depresivo Persistente.</p>
+    <h4 class="text-primary">¿Cómo surge?</h4>
+    <img src="17.webp" alt="imagen" style="float: right;width: 250px;height: 200px;margin-right: 200px">
+    <img src="18.webp" alt="imagen" style="float: right;width: 250px;height: 200px;margin-right: 250px">
+    <p class="text-white">Suele surgir gradualmente debido a:<br>Factores de personalidad<br>Situaciones de vida estresantes prolongadas<br>Vulnerabilidad genética<br>Pérdidas emocionales en etapas tempranas</p>
+    <h4 class="text-primary">Causas</h4>
+    <p class="text-white">Genética<br>Temperamento más pesimista o autocrítico<br>Crianzas difíciles o negligencia emocional<br>Estrés crónico<br>Baja autoestima establecida desde la infancia</p>
+    <h4 class="text-primary">¿Cómo afecta a las personas?</h4>
+    <img src="19.webp" alt="imagen" style="float: right;width: 250px;height: 200px;margin-right: 220px">
+    <p class="text-white">Sensación de estar “deprimido toda la vida”<br>Baja motivación<br>Problemas de concentración<br>Relaciones afectadas<br>Menor productividad<br>Pocas emociones positivas<br>Autoestima muy baja</p>
+    <video src="v4.mp4" controls style="float: right;width: 500px;height: 450px;margin-right: 50px" ></video>
+    <h4 class="text-primary">Consecuencias</h4>
+    <p class="text-white">Problemas en el trabajo o estudios<br>Depresión mayor superpuesta (“depresión doble”)<br>Aislamiento social<br>Fatiga constante<br>Dificultad para disfrutar la vida</p>
+    <h4 class="text-primary">¿Cómo tratarlo?</h4>
+    <p class="text-white">Psicoterapia (TCC, terapia interpersonal)<br>Antidepresivos<br>Ejercicio físico regular<br>Rutinas estables<br>Trabajo en autoestima y habilidades sociales<br>Apoyo emocional cercano</p>
+
+
+
+</body>
+</html>
